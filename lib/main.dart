@@ -1,13 +1,5 @@
 import 'package:flutter/material.dart';
 
-void main() {
-  runApp(const CalculadoraApp());
-}
-
-class CalculadoraApp extends StatelessWidget {
-  const CalculadoraApp({super.key});
-
-  @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Calculadora Ken3000',
@@ -16,7 +8,6 @@ class CalculadoraApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
     );
   }
-}
 
 class CalculadoraPage extends StatefulWidget {
   const CalculadoraPage({super.key});
